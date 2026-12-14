@@ -1,15 +1,63 @@
-# Brewcase – Portfolio Showcase 2.5.0
+# <img src="assets/images/promptuccino-mark.svg" width="36" alt=""> Brewcase – Portfolio Showcase
+
+**Your best work, freshly brewed.**
+
+![Version](https://img.shields.io/badge/version-2.5.0-674634)
+![License](https://img.shields.io/badge/license-GPLv2%20or%20later-a36b3d)
+![WordPress](https://img.shields.io/badge/WordPress-6.3%2B-674634)
 
 A lightweight portfolio manager by an indie WordPress developer who didn't want to pay for a premium plugin just to showcase their own work. Multiple portfolios, project galleries, and simple display controls.
 
-Developed by [The Geekly Gal](https://projects.thegeeklygal.com/). **KISS: Keep It Simple, Stupid.**
+Brewcase (formerly Simple Custom Portfolio) is part of the [Promptuccino](https://promptuccino.com/) family, developed by [The Geekly Gal](https://projects.thegeeklygal.com/).
+
+**KISS: Keep It Simple, Stupid.**
+
+## Features
+
+- Create multiple independent portfolios, each with its own shortcode.
+- Showcase projects with cover images, galleries, descriptions and optional website links.
+- Choose grid, masonry or card layouts.
+- Organize projects with custom project types and filters.
+- Reorder projects and gallery images with drag-and-drop or arrow controls.
+- Customize typography, colors, spacing, image cropping and hover effects.
+- Choose numbered pagination, dots, previous/next buttons, Load More or no pagination.
+- Manage everything in a soft, coffee-inspired WordPress dashboard.
+- No ACF, page builder or custom post type dependency.
+
+## Installation
+
+1. Obtain the Brewcase plugin ZIP, with the internal folder named `brewcase-portfolio-showcase`.
+2. In WordPress, go to **Plugins → Add New Plugin → Upload Plugin**.
+3. Upload the ZIP, install and activate.
+4. Open **Portfolios → All Portfolios** in the admin sidebar.
+
+For developers packaging a checkout of this repository:
+
+```bash
+git archive --format=zip --prefix=brewcase-portfolio-showcase/ -o brewcase-portfolio-showcase-v2.5.0.zip HEAD
+```
 
 ## How to use
-1. Install and activate the ZIP. Go to **Portfolios → All Portfolios**.
-2. Create a portfolio, set its name, cover, description, optional type label and project types (one per line). Save to open the Projects tab. Use Portfolio Details, Project Types and Display Settings to manage the collection.
-3. Click **Add Project** to add projects with names, descriptions, optional links, cover images, gallery images and project types.
-4. Copy the portfolio-specific shortcode and paste into Gutenberg, Elementor or another shortcode-compatible builder. Example: `[brewcase_portfolio id="YOUR-PORTFOLIO-ID"]`. Optional overrides: `layout="masonry" columns="3"`.
-5. Click a project to open a gallery with image navigation, thumbnails, project details and optional website link. On small screens details appear below the gallery.
+
+1. Create a portfolio with a name, optional cover, description and project types.
+2. Open the Projects tab and click **Add Project**.
+3. Add project details, images and an optional website link.
+4. Use **Display Settings** to customize the appearance.
+5. Copy the portfolio-specific shortcode into a Gutenberg Shortcode block, Elementor Shortcode widget or another shortcode-compatible builder.
+
+### Shortcode
+
+```text
+[brewcase_portfolio id="YOUR-PORTFOLIO-ID"]
+```
+
+Optional layout overrides:
+
+```text
+[brewcase_portfolio id="YOUR-PORTFOLIO-ID" layout="masonry" columns="3"]
+```
+
+Clicking a project opens a gallery with image navigation, thumbnails, project details and an optional website link. On smaller screens, details appear below the gallery.
 
 ## Appearance customization
 Display Settings groups controls into expandable Layout & general, Project titles & hover styling, Cover images, Filter appearance, and Pagination sections. Save once to apply all changes. Display Settings includes title visibility (always, hover/focus or hidden), font family, weight, alignment, padding, normal and hover colors, cover image fit and position, image hover effects, and filter alignment and colors. Custom fonts must already be loaded by the site. Hover-only titles remain visible on touch-only devices; hidden titles remain accessible in the gallery. Filters default to centered.
@@ -24,10 +72,24 @@ No custom post type, block editor or ACF dependency. Structured portfolio and pr
 ## Requirements
 WordPress 6.3+, PHP 8.0+, modern browser with native dialog support. GPL-2.0-or-later.
 
-## Upgrading from Simple Custom Portfolio 2.x
-Back up your database and deactivate the old plugin before activating the renamed plugin. Existing data is copied from the legacy option on first use. Replace old shortcode tags with `brewcase_portfolio`, preserving all attributes. The old option is retained and no longer written by this version.
+## Upgrading from Simple Custom Portfolio
 
-## Source code
-All original PHP, JavaScript and CSS files are distributed with the plugin. No build tools are needed.
+Back up your database and deactivate the old plugin before activating Brewcase. The new plugin copies existing portfolio records from the previous database option on first use; original records are retained.
 
-Branding: Brewcase is part of the Promptuccino family by The Geekly Gal. The bundled coffee-cup SVG is the original Promptuccino brand mark, included locally with the plugin. No external requests are needed for branding.
+Replace old shortcode tags (`portfolio`, `simple_portfolio`, `scp_portfolio`, or `tggps_portfolio`) with `brewcase_portfolio`, preserving the existing ID and other attributes.
+
+For older 1.x installations, the portfolio list includes an import for published legacy projects. Old project URLs and individual image captions/links are not preserved by that import.
+
+## Source code and license
+
+All original PHP, JavaScript, CSS and SVG source files are included in the distributed plugin. No external build tools or compilation are required. WordPress provides jQuery and jQuery UI Sortable.
+
+Licensed under [GPLv2 or later](https://www.gnu.org/licenses/gpl-2.0.html).
+
+## The Promptuccino family
+
+Brewcase uses the original Promptuccino coffee-cup mark, bundled locally without external branding requests. The coffee-inspired styling applies to the admin interface, not to your public portfolio design.
+
+Explore [Promptuccino](https://promptuccino.com/) or visit [The Geekly Gal](https://projects.thegeeklygal.com/).
+
+For changes, see the [changelog](CHANGELOG.md). Report bugs through [GitHub Issues](https://github.com/allanajyan/simple-custom-portfolio/issues).
