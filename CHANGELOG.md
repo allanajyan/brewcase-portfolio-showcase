@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.5.0
+- Renamed to The Geekly Gal Portfolio Showcase and introduced tggps prefixes.
+- Replaced previous shortcode registrations with [tggps_portfolio].
+- Copied legacy option into new prefixed storage without deleting old records.
+- Moved menu to position 80 and documented included source.
+
 ## 2.4.0
 - Refined admin styling with a muted sage and warm neutral palette, clearer cards, navigation and form controls.
 - Grouped display controls into expandable sections with a persistent save action and unsaved-change status.

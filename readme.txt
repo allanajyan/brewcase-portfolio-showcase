@@ -1,9 +1,10 @@
-=== Simple Custom Portfolio ===
+=== The Geekly Gal Portfolio Showcase ===
+Contributors: lyannajyan
 Tags: portfolio, gallery, projects, shortcode, masonry
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 2.4.0
+Stable tag: 2.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,7 +28,7 @@ Features:
 1. Install and activate the plugin.
 2. Go to Portfolios in the WordPress admin menu.
 3. Create a portfolio and add your projects.
-4. Copy the portfolio shortcode into a shortcode-compatible page or block.
+4. Copy the [tggps_portfolio] shortcode into a shortcode-compatible page or block.
 
 == Frequently Asked Questions ==
 
@@ -40,6 +41,12 @@ No. The plugin uses WordPress's own administration interface and Media Library.
 No. Portfolio records remain stored in the WordPress database.
 
 == Changelog ==
+
+= 2.5.0 =
+* Renamed the plugin and introduced a unique prefix for registrations and storage.
+* Removed generic and legacy shortcode registrations; added [tggps_portfolio].
+* Lowered the admin menu position and preserved existing data through migration.
+
 
 = 2.4.0 =
 * Refined the administration interface and grouped display settings.
@@ -58,3 +65,12 @@ No. Portfolio records remain stored in the WordPress database.
 == License ==
 
 This plugin is licensed under the GNU General Public License, version 2 or (at your option) any later version.
+
+== Upgrade Notice ==
+
+= 2.5.0 =
+Renamed from Simple Custom Portfolio. Back up your database, deactivate the old plugin before activating this version, and replace existing [portfolio], [simple_portfolio], or [scp_portfolio] shortcodes with [tggps_portfolio], keeping the same attributes. Existing portfolio data is copied from the old option when the new option is first initialized. The old data is retained as a backup.
+
+== Source Code ==
+
+All original PHP, JavaScript and CSS source files are included in the distributed plugin. No compilation, minification step, external build tools or proprietary runtime dependencies are required. WordPress supplies jQuery and jQuery UI Sortable.
