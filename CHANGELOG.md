@@ -1,8 +1,9 @@
 # Changelog
 
 ## 2.5.0
-- Renamed to The Geekly Gal Portfolio Showcase and introduced tggps prefixes.
-- Replaced previous shortcode registrations with [tggps_portfolio].
+- Adopted coffee-themed Brewcase branding and bundled the original Promptuccino SVG locally.
+- Renamed to Brewcase – Portfolio Showcase and introduced brewcase prefixes.
+- Replaced previous shortcode registrations with [brewcase_portfolio].
 - Copied legacy option into new prefixed storage without deleting old records.
 - Moved menu to position 80 and documented included source.
 

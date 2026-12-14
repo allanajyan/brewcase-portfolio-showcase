@@ -1,4 +1,4 @@
-# The Geekly Gal Portfolio Showcase 2.5.0
+# Brewcase – Portfolio Showcase 2.5.0
 
 A lightweight portfolio manager by an indie WordPress developer who didn't want to pay for a premium plugin just to showcase their own work. Multiple portfolios, project galleries, and simple display controls.
 
@@ -8,7 +8,7 @@ Developed by [The Geekly Gal](https://projects.thegeeklygal.com/). **KISS: Keep 
 1. Install and activate the ZIP. Go to **Portfolios → All Portfolios**.
 2. Create a portfolio, set its name, cover, description, optional type label and project types (one per line). Save to open the Projects tab. Use Portfolio Details, Project Types and Display Settings to manage the collection.
 3. Click **Add Project** to add projects with names, descriptions, optional links, cover images, gallery images and project types.
-4. Copy the portfolio-specific shortcode and paste into Gutenberg, Elementor or another shortcode-compatible builder. Example: `[tggps_portfolio id="YOUR-PORTFOLIO-ID"]`. Optional overrides: `layout="masonry" columns="3"`.
+4. Copy the portfolio-specific shortcode and paste into Gutenberg, Elementor or another shortcode-compatible builder. Example: `[brewcase_portfolio id="YOUR-PORTFOLIO-ID"]`. Optional overrides: `layout="masonry" columns="3"`.
 5. Click a project to open a gallery with image navigation, thumbnails, project details and optional website link. On small screens details appear below the gallery.
 
 ## Appearance customization
@@ -25,7 +25,9 @@ No custom post type, block editor or ACF dependency. Structured portfolio and pr
 WordPress 6.3+, PHP 8.0+, modern browser with native dialog support. GPL-2.0-or-later.
 
 ## Upgrading from Simple Custom Portfolio 2.x
-Back up your database and deactivate the old plugin before activating the renamed plugin. Existing data is copied from the legacy option on first use. Replace old shortcode tags with `tggps_portfolio`, preserving all attributes. The old option is retained and no longer written by this version.
+Back up your database and deactivate the old plugin before activating the renamed plugin. Existing data is copied from the legacy option on first use. Replace old shortcode tags with `brewcase_portfolio`, preserving all attributes. The old option is retained and no longer written by this version.
 
 ## Source code
 All original PHP, JavaScript and CSS files are distributed with the plugin. No build tools are needed.
+
+Branding: Brewcase is part of the Promptuccino family by The Geekly Gal. The bundled coffee-cup SVG is the original Promptuccino brand mark, included locally with the plugin. No external requests are needed for branding.

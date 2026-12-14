@@ -1,4 +1,4 @@
-=== The Geekly Gal Portfolio Showcase ===
+=== Brewcase – Portfolio Showcase ===
 Contributors: lyannajyan
 Tags: portfolio, gallery, projects, shortcode, masonry
 Requires at least: 6.3
@@ -28,7 +28,7 @@ Features:
 1. Install and activate the plugin.
 2. Go to Portfolios in the WordPress admin menu.
 3. Create a portfolio and add your projects.
-4. Copy the [tggps_portfolio] shortcode into a shortcode-compatible page or block.
+4. Copy the [brewcase_portfolio] shortcode into a shortcode-compatible page or block.
 
 == Frequently Asked Questions ==
 
@@ -44,7 +44,7 @@ No. Portfolio records remain stored in the WordPress database.
 
 = 2.5.0 =
 * Renamed the plugin and introduced a unique prefix for registrations and storage.
-* Removed generic and legacy shortcode registrations; added [tggps_portfolio].
+* Removed generic and legacy shortcode registrations; added [brewcase_portfolio].
 * Lowered the admin menu position and preserved existing data through migration.
 
 
@@ -69,8 +69,10 @@ This plugin is licensed under the GNU General Public License, version 2 or (at y
 == Upgrade Notice ==
 
 = 2.5.0 =
-Renamed from Simple Custom Portfolio. Back up your database, deactivate the old plugin before activating this version, and replace existing [portfolio], [simple_portfolio], or [scp_portfolio] shortcodes with [tggps_portfolio], keeping the same attributes. Existing portfolio data is copied from the old option when the new option is first initialized. The old data is retained as a backup.
+Renamed from Simple Custom Portfolio. Back up your database, deactivate the old plugin before activating this version, and replace existing [portfolio], [simple_portfolio], or [scp_portfolio], or [tggps_portfolio] shortcodes with [brewcase_portfolio], keeping the same attributes. Existing portfolio data is copied from the previous prefixed option or the original option when the new option is first initialized. The old data is retained as a backup.
 
 == Source Code ==
 
 All original PHP, JavaScript and CSS source files are included in the distributed plugin. No compilation, minification step, external build tools or proprietary runtime dependencies are required. WordPress supplies jQuery and jQuery UI Sortable.
+
+Branding: Brewcase is part of the Promptuccino family by The Geekly Gal. The bundled coffee-cup SVG is the original Promptuccino brand mark, included locally with the plugin. No external requests are needed for branding.
