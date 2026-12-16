@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Brewcase – Portfolio Showcase
  * Description: A lightweight portfolio manager by an indie WordPress developer who didn't want to pay for a premium plugin just to showcase their own work. Multiple portfolios, project galleries, and simple display controls.
- * Version: 2.5.0
+ * Version: 2.6.0
  * Requires at least: 6.3
  * Requires PHP: 8.0
  * Author: The Geekly Gal

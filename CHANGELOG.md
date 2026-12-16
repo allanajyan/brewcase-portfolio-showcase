@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.6.0
+
+- Merged project ordering into Projects, with drag-and-drop and accessible arrow controls that save automatically.
+- Added instant name search, type filtering, alphabetical sorting and quick duplication.
+- Added a card-style Project Types manager with add/edit dialogs, counts, admin-only colors and confirmed deletion that preserves projects.
+- Preserved existing portfolio data and frontend shortcode behavior.
+
 ## 2.5.0
 - Adopted coffee-themed Brewcase branding and bundled the original Promptuccino SVG locally.
 - Renamed to Brewcase – Portfolio Showcase and introduced brewcase prefixes.

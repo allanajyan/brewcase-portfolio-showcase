@@ -2,7 +2,7 @@
 
 **Your best work, freshly brewed.**
 
-![Version](https://img.shields.io/badge/version-2.5.0-674634)
+![Version](https://img.shields.io/badge/version-2.6.0-674634)
 ![License](https://img.shields.io/badge/license-GPLv2%20or%20later-a36b3d)
 ![WordPress](https://img.shields.io/badge/WordPress-6.3%2B-674634)
 
@@ -17,8 +17,9 @@ Brewcase (formerly Simple Custom Portfolio) is part of the [Promptuccino](https:
 - Create multiple independent portfolios, each with its own shortcode.
 - Showcase projects with cover images, galleries, descriptions and optional website links.
 - Choose grid, masonry or card layouts.
-- Organize projects with custom project types and filters.
-- Reorder projects and gallery images with drag-and-drop or arrow controls.
+- Manage project types with add/edit dialogs, category colors, project counts and safe deletion.
+- Search projects by name, filter by type, or sort alphabetically.
+- Reorder projects directly in the Projects tab with drag-and-drop, arrow controls and automatic saving. Reorder gallery images independently.
 - Customize typography, colors, spacing, image cropping and hover effects.
 - Choose numbered pagination, dots, previous/next buttons, Load More or no pagination.
 - Manage everything in a soft, coffee-inspired WordPress dashboard.
@@ -34,12 +35,12 @@ Brewcase (formerly Simple Custom Portfolio) is part of the [Promptuccino](https:
 For developers packaging a checkout of this repository:
 
 ```bash
-git archive --format=zip --prefix=brewcase-portfolio-showcase/ -o brewcase-portfolio-showcase-v2.5.0.zip HEAD
+git archive --format=zip --prefix=brewcase-portfolio-showcase/ -o brewcase-portfolio-showcase-v2.6.0.zip HEAD
 ```
 
 ## How to use
 
-1. Create a portfolio with a name, optional cover, description and project types.
+1. Create a portfolio with a name, optional cover and description. Add categories in Project Types.
 2. Open the Projects tab and click **Add Project**.
 3. Add project details, images and an optional website link.
 4. Use **Display Settings** to customize the appearance.
@@ -63,7 +64,7 @@ Clicking a project opens a gallery with image navigation, thumbnails, project de
 Display Settings groups controls into expandable Layout & general, Project titles & hover styling, Cover images, Filter appearance, and Pagination sections. Save once to apply all changes. Display Settings includes title visibility (always, hover/focus or hidden), font family, weight, alignment, padding, normal and hover colors, cover image fit and position, image hover effects, and filter alignment and colors. Custom fonts must already be loaded by the site. Hover-only titles remain visible on touch-only devices; hidden titles remain accessible in the gallery. Filters default to centered.
 
 ## Pagination and gallery management
-In Display Settings, choose None, Numbered pages, Bullets / dots, Previous / Next or Load More and set 1–100 projects per page. Existing portfolios default to None. Pagination appearance is configurable per portfolio: alignment, font size and weight, spacing, padding, dot size, border width and radius, normal/active/hover colors, navigation labels and project count visibility. Filtering resets pagination; each shortcode instance works independently. Pagination is client-side, so all project markup is rendered initially. Admin projects are searchable and paginated at 12 per page. Rename or clear project types to update assigned projects. Use the Reorder Projects tab to drag projects or move them with arrow buttons, then save. The saved order applies to all frontend layouts and pagination. Gallery images can be reordered by dragging or arrow buttons and removed individually.
+In Display Settings, choose None, Numbered pages, Bullets / dots, Previous / Next or Load More and set 1–100 projects per page. Existing portfolios default to None. Pagination appearance is configurable per portfolio: alignment, font size and weight, spacing, padding, dot size, border width and radius, normal/active/hover colors, navigation labels and project count visibility. Filtering resets pagination; each shortcode instance works independently. Pagination is client-side, so all project markup is rendered initially. Search by project name or filter by type directly in the Projects tab. Select Manual order to drag projects or use arrow controls; the order saves automatically. When filtered, hidden projects keep their positions. Alphabetical sorting is for the admin view only. Add, rename and color-code types in Project Types; deleting a type removes its assignments but keeps projects. The saved order applies to all frontend layouts and pagination. Gallery images can be reordered by dragging or arrow buttons and removed individually.
 
 ## Storage and permissions
 No custom post type, block editor or ACF dependency. Structured portfolio and project records are stored in a non-autoloaded WordPress option; images remain in the Media Library. Administrator access is required. Intended for small to medium portfolios, not a large multi-editor content system. No independent project URLs.
